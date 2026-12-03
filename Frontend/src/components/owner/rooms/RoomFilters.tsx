@@ -64,14 +64,14 @@ export function RoomFilters({
     { label: "Least Beds", value: "beds_low" },
   ];
 
-  
+    
   return (
     <div className="bg-white dark:bg-[#111622] rounded-2xl border border-brand-border/80 dark:border-[#222E42] p-3 sm:p-4 shadow-2xs space-y-3">
       {/* Top Search & Primary Action Row */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
         {/* Search Bar */}
         <div className="relative flex-1">
-          <Search className="w-4 h-4 text-brand-muted dark:text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <Search className="w-4 h-4 text-brand-muted dark:text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />  
           <input
             type="text"
             value={filters.searchQuery}
